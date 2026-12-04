@@ -1,6 +1,6 @@
 {
   "_guide": "What the trend scanner shops for. Each keyword is searched on CJ Dropshipping; the most-listed matching products (the ones the most stores are selling) become products in that tab. The AI trend hunter rewrites this file twice a week. Fields: q = search words (plain English, no brand names), cat = tab id from categories.json, score = 1-100 how hot it is right now, why = one honest sentence shown as 'Why it's hot' (no made-up numbers), src = where you saw the trend. Keep 20-80 keywords. Remove ones that cooled off.",
-  "updated": "2026-11-20",
+  "updated": "2026-12-03",
   "keywords": [
     { "q": "squishy toy", "cat": "toys", "score": 96, "why": "Squishy toys are TikTok Shop's breakout toy of 2026.", "src": "https://www.fastmoss.com/blog/best-selling-toys-on-tiktok-shop-what-sold-last-christmas-and-whats-trending-for-2026/" },
     { "q": "fidget toy adult desk", "cat": "toys", "score": 80, "why": "Desk fidgets keep selling as stocking stuffers.", "src": "https://www.fastmoss.com/blog/best-selling-toys-on-tiktok-shop-what-sold-last-christmas-and-whats-trending-for-2026/" },
@@ -38,13 +38,20 @@
     { "q": "handheld milk frother", "cat": "home", "score": 66, "why": "Home-cafe gadgets keep trending.", "src": "https://www.doba.com/blog/find-products-and-suppliers/trending-picks/best-dropshipping-products-for-q4-2026-15-picks-by-category-39778" },
     { "q": "spice organizer drawer", "cat": "home", "score": 62, "why": "Organizing hacks are evergreen on TikTok.", "src": "https://www.sellthetrend.com/blog/trending-products-for-dropshipping" },
     { "q": "mini handheld vacuum", "cat": "home", "score": 68, "why": "Compact vacuums for desks and cars are a popular gift.", "src": "https://www.doba.com/blog/find-products-and-suppliers/trending-picks/best-dropshipping-products-for-q4-2026-15-picks-by-category-39778" },
-    { "q": "electric wine opener", "cat": "home", "score": 66, "why": "Electric wine openers are a top hosting-gift pick for November 2026.", "src": "https://www.autods.com/blog/best-dropshipping-products-for-november-2026/" },
-    { "q": "rechargeable hand warmer", "cat": "cozy", "score": 86, "why": "Rechargeable hand warmers were selling 10K+ a month on Amazon in late October 2026.", "src": "https://easync.io/articles/the-best-dropshipping-christmas-products-to-sell/" },
+    { "q": "electric wine opener", "cat": "home", "score": 62, "why": "Electric wine openers are a top hosting-gift pick for November 2026.", "src": "https://www.autods.com/blog/best-dropshipping-products-for-november-2026/" },
+    { "q": "rechargeable hand warmer", "cat": "cozy", "score": 80, "why": "Rechargeable hand warmers were selling 10K+ a month on Amazon in late October 2026.", "src": "https://easync.io/articles/the-best-dropshipping-christmas-products-to-sell/" },
     { "q": "wearable blanket hoodie", "cat": "cozy", "score": 84, "why": "Wearable blankets lead fall 2026's 'cozy core' trend.", "src": "https://www.wishdeck.com/blog/viral-tiktok-gift-trends-cozy-finds-dorm-halloween-2026" },
     { "q": "fuzzy slipper socks", "cat": "cozy", "score": 66, "why": "A stocking stuffer that always sells.", "src": "https://www.doba.com/blog/find-products-and-suppliers/trending-picks/15-best-christmas-dropshipping-products-to-sell-in-2026-39789" },
     { "q": "heated eye mask", "cat": "cozy", "score": 64, "why": "Warm eye masks are a popular self-care gift.", "src": "https://www.wishdeck.com/blog/viral-tiktok-gift-trends-cozy-finds-dorm-halloween-2026" },
-    { "q": "crocodile slippers", "cat": "cozy", "score": 78, "why": "Chompy crocodile slippers are one of the top cozy picks for November 2026.", "src": "https://www.autods.com/blog/best-dropshipping-products-for-november-2026/" },
-    { "q": "memory foam neck pillow", "cat": "cozy", "score": 80, "why": "Neck pillows were one of TikTok Shop's top-selling gift items in October 2026.", "src": "https://www.fastmoss.com/blog/tiktok-shop-holiday-gift-ideas-2026/" },
-    { "q": "usb heated vest", "cat": "cozy", "score": 72, "why": "Battery-heated vests are one of the top cold-weather picks for Q4 2026.", "src": "https://www.autods.com/blog/q4-dropshipping-products/" }
+    { "q": "crocodile slippers", "cat": "cozy", "score": 72, "why": "Chompy crocodile slippers are one of the top cozy picks for November 2026.", "src": "https://www.autods.com/blog/best-dropshipping-products-for-november-2026/" },
+    { "q": "memory foam neck pillow", "cat": "cozy", "score": 72, "why": "Neck pillows were one of TikTok Shop's top-selling gift items in October 2026.", "src": "https://www.fastmoss.com/blog/tiktok-shop-holiday-gift-ideas-2026/" },
+    { "q": "usb heated vest", "cat": "cozy", "score": 64, "why": "Battery-heated vests are one of the top cold-weather picks for Q4 2026.", "src": "https://www.autods.com/blog/q4-dropshipping-products/" },
+    { "q": "mini keychain digital camera", "cat": "tech", "score": 82, "why": "Retro keychain cameras keep showing up in 2026 stocking-stuffer guides and TikTok finds.", "src": "https://www.goodmorningamerica.com/shop/story/best-stocking-stuffers-126903766" },
+    { "q": "pink christmas ornaments", "cat": "room", "score": 84, "why": "TikTok says #pinkchristmas posts are up over 210% as 'Pinksmas' becomes a top 2026 holiday look.", "src": "https://www.socialmediatoday.com/news/tiktok-highlights-2026-holiday-trends/875560/" },
+    { "q": "flameless candle centerpiece", "cat": "room", "score": 76, "why": "Flameless Christmas candle centerpieces made Sell The Trend's December 2026 winning-products list.", "src": "https://www.sellthetrend.com/blog/winning-products" },
+    { "q": "snowflake projector light", "cat": "room", "score": 74, "why": "Snowflake holiday projectors fill this season's best-seller pages for outdoor holiday lights.", "src": "https://www.amazon.com/Best-Sellers-Decorative-Outdoor-Lighting-Projectors/zgbs/hi/17171449011" },
+    { "q": "prank gift box", "cat": "toys", "score": 76, "why": "A prank gift box was TikTok Shop's top toy last December, and gag gifts are climbing again.", "src": "https://www.fastmoss.com/blog/best-selling-toys-on-tiktok-shop-what-sold-last-christmas-and-whats-trending-for-2026/" },
+    { "q": "food shaped plush pillow", "cat": "toys", "score": 72, "why": "Food-shaped comfort plushies keep trending on TikTok as funny, cozy gifts.", "src": "https://kinwintoys.com/plush-toys-going-viral-on-tiktok/" },
+    { "q": "windshield frost cover", "cat": "home", "score": 60, "why": "Windshield frost covers made Sell The Trend's December 2026 winning-products list.", "src": "https://www.sellthetrend.com/blog/winning-products" }
   ]
 }

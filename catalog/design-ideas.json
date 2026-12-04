@@ -115,6 +115,127 @@
       },
       "why": "The format is all over TikTok this month, and this punchline is wholesome enough to gift to anyone.",
       "src": "https://trending.knowyourmeme.com/editorials/guides/whats-the-i-got-so-mad-meme-the-viral-trend-about-absurd-ways-to-express-anger-explained"
+    },
+    {
+      "id": "huss-huss-huss",
+      "name": "Huss Huss Huss",
+      "blurb": "Huss huss huss. The sound of someone giving 110% while everyone else is out partying. Cardio, but make it a meme.",
+      "trendNote": "'Huss Huss Huss' blew up on TikTok in mid-November 2026 and placed in Know Your Meme's November Meme of the Month poll.",
+      "tags": [
+        "huss",
+        "huss huss huss",
+        "gym",
+        "meme",
+        "slang"
+      ],
+      "score": 80,
+      "added": "2026-12-03",
+      "styles": [
+        "tee",
+        "hoodie"
+      ],
+      "colors": {
+        "Black": "dark",
+        "White": "light"
+      },
+      "defaultColor": "Black",
+      "art": {
+        "recipe": "stack",
+        "icon": "stars",
+        "lines": [
+          {
+            "t": "HUSS",
+            "font": "black"
+          },
+          {
+            "t": "HUSS",
+            "font": "black",
+            "size": 0.8
+          },
+          {
+            "t": "HUSS",
+            "font": "black",
+            "size": 0.6
+          }
+        ],
+        "caption": "cardio in progress",
+        "outline": true,
+        "shadow": true
+      },
+      "palette": {
+        "dark": {
+          "text": "#FFFFFF",
+          "accent": "#FF9F1C",
+          "accent2": "#2EC4B6",
+          "outline": "#0B0B0F"
+        },
+        "light": {
+          "text": "#111111",
+          "accent": "#E07B00",
+          "accent2": "#118C80",
+          "outline": "#FFFFFF"
+        }
+      },
+      "why": "A top-4 November meme with gym-bro energy, so it sells to the same crowd as the Bicep Heart and Locked In shirts.",
+      "src": "https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me"
+    },
+    {
+      "id": "merry-pinksmas",
+      "name": "Merry Pinksmas",
+      "blurb": "Blush trees, bubblegum ornaments, zero red and green. A holiday shirt for the Pinksmas crowd.",
+      "trendNote": "TikTok named pink 'Pinksmas' Christmas one of its 2026 holiday trends.",
+      "tags": [
+        "pinksmas",
+        "pink christmas",
+        "christmas",
+        "holiday",
+        "gift"
+      ],
+      "score": 82,
+      "added": "2026-12-03",
+      "styles": [
+        "tee",
+        "hoodie"
+      ],
+      "colors": {
+        "Black": "dark",
+        "White": "light"
+      },
+      "defaultColor": "Black",
+      "art": {
+        "recipe": "stack",
+        "icon": "sparkles",
+        "lines": [
+          {
+            "t": "MERRY",
+            "font": "retro",
+            "size": 0.6
+          },
+          {
+            "t": "PINKSMAS",
+            "font": "black"
+          }
+        ],
+        "caption": "red and green are optional",
+        "outline": true,
+        "shadow": true
+      },
+      "palette": {
+        "dark": {
+          "text": "#FFFFFF",
+          "accent": "#FF8FC7",
+          "accent2": "#FFD6E8",
+          "outline": "#0B0B0F"
+        },
+        "light": {
+          "text": "#111111",
+          "accent": "#E0458F",
+          "accent2": "#C2185B",
+          "outline": "#FFFFFF"
+        }
+      },
+      "why": "TikTok reports #pinkchristmas posts up over 210% this season, and a pink holiday shirt is an easy December gift.",
+      "src": "https://www.socialmediatoday.com/news/tiktok-highlights-2026-holiday-trends/875560/"
     }
   ]
 }

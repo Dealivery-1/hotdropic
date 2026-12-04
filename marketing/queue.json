@@ -1,13 +1,12 @@
 {
   "_guide": "Posts the daily auto-promoter uses instead of writing its own. One per date (US Eastern). 'product' is an optional product id from the store (the post links to it and uses its photo); without it the post links to the home page. Leave links out of the text (the poster adds a tracked link). No made-up discounts, prices or claims. The AI trend hunter refills this twice a week.",
   "posts": [
-    { "date": "2026-11-20", "product": "bicep-heart-tee", "text": "Flex it into a heart 💪❤️💪 The Bicep Heart Club tee, for the wholesome gym trend everyone is copying. #TheHotDropic #bicepheart #gymtok" },
-    { "date": "2026-11-21", "product": "pterodactyl-tee", "text": "Mexico, 2026. We know what we saw. 🦖 Pterodactyl Sighting Club tees are live. #TheHotDropic #pterodactyl #memes" },
-    { "date": "2026-11-22", "product": "fih-navidad-tee", "text": "Feliz fih-mas 🎄🐟 The fih navidad tee is your new holiday party shirt. #TheHotDropic #fih #christmasshirt" },
-    { "date": "2026-11-23", "text": "New in Cozy Season: crocodile slippers 🐊 Your feet, but make them chompy. #TheHotDropic #cozyseason" },
-    { "date": "2026-11-24", "product": "certified-unc-tee", "text": "'Unc' made a 2026 Word of the Year shortlist. Know someone who earned it? 🎁 Certified Unc tee. #TheHotDropic #unc #giftideas" },
-    { "date": "2026-11-25", "text": "Traveling for Thanksgiving? ✈️ New in Cozy Season: memory foam neck pillows for the drive or the flight. #TheHotDropic #thanksgiving" },
-    { "date": "2026-11-26", "product": "fih-hoodie", "text": "Happy Thanksgiving 🦃 Thankful for family, leftovers and the fih. 🐟 #TheHotDropic #fih #thanksgiving" },
-    { "date": "2026-11-27", "text": "Skipping the Black Friday crowds? Same. 🛋️ Meme tees, room glow-ups and cozy finds, shopped from the couch. #TheHotDropic #giftideas" }
+    { "date": "2026-12-04", "product": "fih-navidad-tee", "text": "Feliz fih-mas 🎄🐟 The fih navidad tee is ready for every holiday party on your calendar. #TheHotDropic #fih #christmasshirt" },
+    { "date": "2026-12-05", "text": "New in Room & LED: pink Christmas ornaments 🎀 Pinksmas is one of TikTok's big holiday looks this year. #TheHotDropic #pinkmas" },
+    { "date": "2026-12-06", "product": "bicep-heart-hoodie", "text": "Flex it into a heart, now in hoodie form 💪❤️💪 Bicep Heart Club for the gym, the couch, or both. #TheHotDropic #bicepheart" },
+    { "date": "2026-12-07", "text": "New in Tech & Gadgets: mini keychain cameras 📸 Tiny, retro and made for stockings. #TheHotDropic #stockingstuffers" },
+    { "date": "2026-12-08", "product": "certified-unc-hoodie", "text": "Got an unc on your gift list? 🎁 The Certified Unc hoodie: earned, not given. #TheHotDropic #unc #giftideas" },
+    { "date": "2026-12-09", "text": "White elephant coming up? 🎁 New in Fidgets & Toys: prank gift boxes. Let the chaos begin. #TheHotDropic #whiteelephant" },
+    { "date": "2026-12-10", "product": "fih-calling-tee", "text": "Incoming call from fih 📞🐟 Decline at your own risk. #TheHotDropic #fih #memes" }
   ]
 }
