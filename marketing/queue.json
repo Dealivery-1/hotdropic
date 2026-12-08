@@ -1,12 +1,12 @@
 {
   "_guide": "Posts the daily auto-promoter uses instead of writing its own. One per date (US Eastern). 'product' is an optional product id from the store (the post links to it and uses its photo); without it the post links to the home page. Leave links out of the text (the poster adds a tracked link). No made-up discounts, prices or claims. The AI trend hunter refills this twice a week.",
   "posts": [
-    { "date": "2026-12-04", "product": "fih-navidad-tee", "text": "Feliz fih-mas 🎄🐟 The fih navidad tee is ready for every holiday party on your calendar. #TheHotDropic #fih #christmasshirt" },
-    { "date": "2026-12-05", "text": "New in Room & LED: pink Christmas ornaments 🎀 Pinksmas is one of TikTok's big holiday looks this year. #TheHotDropic #pinkmas" },
-    { "date": "2026-12-06", "product": "bicep-heart-hoodie", "text": "Flex it into a heart, now in hoodie form 💪❤️💪 Bicep Heart Club for the gym, the couch, or both. #TheHotDropic #bicepheart" },
-    { "date": "2026-12-07", "text": "New in Tech & Gadgets: mini keychain cameras 📸 Tiny, retro and made for stockings. #TheHotDropic #stockingstuffers" },
     { "date": "2026-12-08", "product": "certified-unc-hoodie", "text": "Got an unc on your gift list? 🎁 The Certified Unc hoodie: earned, not given. #TheHotDropic #unc #giftideas" },
     { "date": "2026-12-09", "text": "White elephant coming up? 🎁 New in Fidgets & Toys: prank gift boxes. Let the chaos begin. #TheHotDropic #whiteelephant" },
-    { "date": "2026-12-10", "product": "fih-calling-tee", "text": "Incoming call from fih 📞🐟 Decline at your own risk. #TheHotDropic #fih #memes" }
+    { "date": "2026-12-10", "product": "fih-calling-tee", "text": "Incoming call from fih 📞🐟 Decline at your own risk. #TheHotDropic #fih #memes" },
+    { "date": "2026-12-11", "text": "New in Room & LED: smart LED curtain lights ✨ Pick colors from your phone and let them dance to the music. #TheHotDropic #roomdecor" },
+    { "date": "2026-12-12", "product": "locked-in-hoodie", "text": "Finals week? Lock in. 🔒 The Locked In hoodie says do not disturb so you don't have to. #TheHotDropic #finalsweek" },
+    { "date": "2026-12-13", "text": "New in Cozy Season: rechargeable heated gloves 🧤 For cold commutes and frozen fingers. #TheHotDropic #cozyseason" },
+    { "date": "2026-12-14", "product": "fih-navidad-hoodie", "text": "Ugly sweater party? Bring the fih instead 🎅🐟 The fih navidad hoodie, ready for the holidays. #TheHotDropic #fih" }
   ]
 }
