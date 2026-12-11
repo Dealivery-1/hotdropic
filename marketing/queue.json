@@ -1,12 +1,13 @@
 {
   "_guide": "Posts the daily auto-promoter uses instead of writing its own. One per date (US Eastern). 'product' is an optional product id from the store (the post links to it and uses its photo); without it the post links to the home page. Leave links out of the text (the poster adds a tracked link). No made-up discounts, prices or claims. The AI trend hunter refills this twice a week.",
   "posts": [
-    { "date": "2026-12-08", "product": "certified-unc-hoodie", "text": "Got an unc on your gift list? 🎁 The Certified Unc hoodie: earned, not given. #TheHotDropic #unc #giftideas" },
-    { "date": "2026-12-09", "text": "White elephant coming up? 🎁 New in Fidgets & Toys: prank gift boxes. Let the chaos begin. #TheHotDropic #whiteelephant" },
-    { "date": "2026-12-10", "product": "fih-calling-tee", "text": "Incoming call from fih 📞🐟 Decline at your own risk. #TheHotDropic #fih #memes" },
     { "date": "2026-12-11", "text": "New in Room & LED: smart LED curtain lights ✨ Pick colors from your phone and let them dance to the music. #TheHotDropic #roomdecor" },
     { "date": "2026-12-12", "product": "locked-in-hoodie", "text": "Finals week? Lock in. 🔒 The Locked In hoodie says do not disturb so you don't have to. #TheHotDropic #finalsweek" },
     { "date": "2026-12-13", "text": "New in Cozy Season: rechargeable heated gloves 🧤 For cold commutes and frozen fingers. #TheHotDropic #cozyseason" },
-    { "date": "2026-12-14", "product": "fih-navidad-hoodie", "text": "Ugly sweater party? Bring the fih instead 🎅🐟 The fih navidad hoodie, ready for the holidays. #TheHotDropic #fih" }
+    { "date": "2026-12-14", "product": "fih-navidad-hoodie", "text": "Ugly sweater party? Bring the fih instead 🎅🐟 The fih navidad hoodie, ready for the holidays. #TheHotDropic #fih" },
+    { "date": "2026-12-15", "text": "New in Cozy Season: the giant tortilla blanket 🌯 Wrap up like a burrito. Peak white elephant energy. #TheHotDropic #whiteelephant" },
+    { "date": "2026-12-16", "product": "bicep-heart-tee", "text": "Flex it into a heart 💪❤️ The Bicep Heart Club tee, for the gym buddy on your list. #TheHotDropic #gymgift" },
+    { "date": "2026-12-17", "text": "New in Fidgets & Toys: butter squishy stress toys 🧈 Squeeze. Relax. Repeat. #TheHotDropic #stockingstuffers" },
+    { "date": "2026-12-18", "product": "aura-hoodie", "text": "Walk into the holiday party. Gain aura. Leave. ✨ The +1000 Aura hoodie. #TheHotDropic #aura" }
   ]
 }
