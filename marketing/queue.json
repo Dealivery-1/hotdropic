@@ -1,12 +1,12 @@
 {
   "_guide": "Posts the daily auto-promoter uses instead of writing its own. One per date (US Eastern). 'product' is an optional product id from the store (the post links to it and uses its photo); without it the post links to the home page. Leave links out of the text (the poster adds a tracked link). No made-up discounts, prices or claims. The AI trend hunter refills this twice a week.",
   "posts": [
-    { "date": "2026-12-15", "text": "New in Cozy Season: the giant tortilla blanket 🌯 Wrap up like a burrito. Peak white elephant energy. #TheHotDropic #whiteelephant" },
-    { "date": "2026-12-16", "product": "bicep-heart-tee", "text": "Flex it into a heart 💪❤️ The Bicep Heart Club tee, for the gym buddy on your list. #TheHotDropic #gymgift" },
-    { "date": "2026-12-17", "text": "New in Fidgets & Toys: butter squishy stress toys 🧈 Squeeze. Relax. Repeat. #TheHotDropic #stockingstuffers" },
-    { "date": "2026-12-18", "product": "aura-hoodie", "text": "Walk into the holiday party. Gain aura. Leave. ✨ The +1000 Aura hoodie. #TheHotDropic #aura" },
-    { "date": "2026-12-19", "product": "certified-unc-tee", "text": "Know someone who says 'back in my day' about 2019? 🎁 The Certified Unc tee was made for them. #TheHotDropic #giftideas" },
-    { "date": "2026-12-20", "text": "New in Home & Kitchen: resistance band sets 💪 Get a head start on those New Year goals. #TheHotDropic #newyeargoals" },
-    { "date": "2026-12-21", "product": "fih-tee", "text": "First day of winter. Still a fish. 🐟❄️ The original fih tee. #TheHotDropic #fih" }
+    { "date": "2026-12-27", "product": "fih-hoodie", "text": "It's cold out there. Even the fih needs a hoodie. 🐟 #TheHotDropic #fih" },
+    { "date": "2026-12-28", "text": "Holiday gift card still unspent? New in Room & LED: duck lamps 🦆 Small, glowy and weirdly calming. #TheHotDropic #roomdecor" },
+    { "date": "2026-12-29", "product": "locked-in-hoodie", "text": "New year loading. Time to lock in. 🔒 The Locked In hoodie, for the gym, the grind and the group project. #TheHotDropic #lockedin" },
+    { "date": "2026-12-30", "text": "New in Home & Kitchen: the hand-crank rotary cheese grater 🧀 One of TikTok Shop's best sellers this month. #TheHotDropic #kitchengadgets" },
+    { "date": "2026-12-31", "text": "Last day of 2026 🎉 Whatever your 2027 goals are, resistance bands and push-up boards are waiting in Home & Kitchen. #TheHotDropic #newyeargoals" },
+    { "date": "2027-01-01", "product": "certified-unc-tee", "text": "Happy New Year! 🎆 Another year older, one step closer to Certified Unc status. #TheHotDropic #happynewyear" },
+    { "date": "2027-01-02", "text": "New in Pets: flying-saucer dog balls 🐶 One of the hottest new pet toys on TikTok Shop this month. #TheHotDropic #dogsoftiktok" }
   ]
 }
