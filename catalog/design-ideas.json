@@ -127,7 +127,7 @@
         "meme",
         "slang"
       ],
-      "score": 84,
+      "score": 72,
       "added": "2026-12-26",
       "styles": [
         "tee",
@@ -177,6 +177,69 @@
       },
       "why": "Still one of the three TikTok trends getting the most new videos on December 22, and its gym energy fits New Year workout season.",
       "src": "https://viralremix.org/tiktok-trends/2026-12-22"
+    },
+    {
+      "id": "2027-is-the-new-2017",
+      "name": "2027 Is the New 2017",
+      "blurb": "Flower crowns, fidget spinners, galaxy prints on everything. The throwback year is back, and this time you're ready for it.",
+      "trendNote": "'2027 is the new 2017' is the next wave of the nostalgia trend that took over the start of 2026.",
+      "tags": [
+        "2027",
+        "2017",
+        "nostalgia",
+        "throwback",
+        "new year",
+        "meme"
+      ],
+      "score": 80,
+      "added": "2026-12-28",
+      "styles": [
+        "tee",
+        "hoodie"
+      ],
+      "colors": {
+        "Black": "dark",
+        "White": "light"
+      },
+      "defaultColor": "Black",
+      "art": {
+        "recipe": "stack",
+        "icon": "sparkles",
+        "lines": [
+          {
+            "t": "2027",
+            "font": "black"
+          },
+          {
+            "t": "IS THE NEW",
+            "font": "narrow",
+            "size": 0.42
+          },
+          {
+            "t": "2017",
+            "font": "retro"
+          }
+        ],
+        "caption": "throwback mode: on",
+        "outline": true,
+        "shadow": true
+      },
+      "palette": {
+        "dark": {
+          "text": "#FFFFFF",
+          "accent": "#2EC4B6",
+          "accent2": "#F4A6B8",
+          "outline": "#0B0B0F"
+        },
+        "light": {
+          "text": "#111111",
+          "accent": "#118C80",
+          "accent2": "#B5536B",
+          "outline": "#FFFFFF"
+        }
+      },
+      "why": "It's on the Dec 20-26 new-memes list right as the year flips, and last year's '2026 is the new 2016' version went mainstream on New Year's Day, so the timing is ideal.",
+      "src": "https://trendrundown.com/x/new-memes-this-week"
     }
   ]
 }

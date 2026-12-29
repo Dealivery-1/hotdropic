@@ -1,12 +1,12 @@
 {
   "_guide": "Posts the daily auto-promoter uses instead of writing its own. One per date (US Eastern). 'product' is an optional product id from the store (the post links to it and uses its photo); without it the post links to the home page. Leave links out of the text (the poster adds a tracked link). No made-up discounts, prices or claims. The AI trend hunter refills this twice a week.",
   "posts": [
-    { "date": "2026-12-27", "product": "fih-hoodie", "text": "It's cold out there. Even the fih needs a hoodie. 🐟 #TheHotDropic #fih" },
-    { "date": "2026-12-28", "text": "Holiday gift card still unspent? New in Room & LED: duck lamps 🦆 Small, glowy and weirdly calming. #TheHotDropic #roomdecor" },
     { "date": "2026-12-29", "product": "locked-in-hoodie", "text": "New year loading. Time to lock in. 🔒 The Locked In hoodie, for the gym, the grind and the group project. #TheHotDropic #lockedin" },
     { "date": "2026-12-30", "text": "New in Home & Kitchen: the hand-crank rotary cheese grater 🧀 One of TikTok Shop's best sellers this month. #TheHotDropic #kitchengadgets" },
-    { "date": "2026-12-31", "text": "Last day of 2026 🎉 Whatever your 2027 goals are, resistance bands and push-up boards are waiting in Home & Kitchen. #TheHotDropic #newyeargoals" },
+    { "date": "2026-12-31", "text": "Last day of 2026 🎉 Whatever your 2027 goals are, Pilates boards, resistance bands and push-up boards are waiting in Home & Kitchen. #TheHotDropic #newyeargoals" },
     { "date": "2027-01-01", "product": "certified-unc-tee", "text": "Happy New Year! 🎆 Another year older, one step closer to Certified Unc status. #TheHotDropic #happynewyear" },
-    { "date": "2027-01-02", "text": "New in Pets: flying-saucer dog balls 🐶 One of the hottest new pet toys on TikTok Shop this month. #TheHotDropic #dogsoftiktok" }
+    { "date": "2027-01-02", "text": "New in Pets: flying-saucer dog balls 🐶 One of the hottest new pet toys on TikTok Shop this month. #TheHotDropic #dogsoftiktok" },
+    { "date": "2027-01-03", "text": "Resolution #1: drink more water. 💧 New in Home & Kitchen: big water bottles with time markers so you can actually keep it. #TheHotDropic #newyearnewme" },
+    { "date": "2027-01-04", "product": "aura-tee", "text": "First Monday of 2027. Walk in, gain aura, leave. ✨ The +1000 Aura tee. #TheHotDropic #aura" }
   ]
 }
